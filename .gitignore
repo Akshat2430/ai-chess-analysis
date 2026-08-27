@@ -1,0 +1,8 @@
+.cache/
+reports/
+__pycache__/
+*.pyc
+*.json
+!opera_eval.json
+.DS_Store
+.env

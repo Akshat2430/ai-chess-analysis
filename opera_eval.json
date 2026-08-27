@@ -1,0 +1,1965 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "white": "Paul Morphy",
+    "black": "Duke Karl / Count Isouard",
+    "result": "1-0",
+    "eco": "C41",
+    "opening": "Philidor Defense",
+    "time_control": "",
+    "date": "1858.11.02",
+    "event": "Paris Opera",
+    "site": "Paris FRA",
+    "headers": {
+      "Event": "Paris Opera",
+      "Site": "Paris FRA",
+      "Date": "1858.11.02",
+      "Round": "?",
+      "White": "Paul Morphy",
+      "Black": "Duke Karl / Count Isouard",
+      "Result": "1-0",
+      "ECO": "C41",
+      "Opening": "Philidor Defense"
+    }
+  },
+  "engine": {
+    "name": "Stockfish 16",
+    "depth": 15,
+    "multipv": 2
+  },
+  "moves": [
+    {
+      "ply": 1,
+      "fullmove": 1,
+      "side": "white",
+      "san": "e4",
+      "uci": "e2e4",
+      "fen_before": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "fen_after": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "eval_before": {
+        "cp_mover": 23,
+        "score_obj": {
+          "type": "cp",
+          "value": 23
+        }
+      },
+      "eval_after": {
+        "cp_mover": 26,
+        "score_obj": {
+          "type": "cp",
+          "value": -26
+        }
+      },
+      "eval_white_cp": 26,
+      "best_move": {
+        "san": "e4",
+        "uci": "e2e4",
+        "cp_mover": 23
+      },
+      "second_best": {
+        "san": "d4",
+        "uci": "d2d4",
+        "cp_mover": 20
+      },
+      "best_line_after": [
+        "c7c5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c5d4",
+        "f3d4",
+        "g8f6",
+        "b1c3"
+      ],
+      "cpl": 0,
+      "winperc_before": 52.12,
+      "winperc_after": 52.39,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 2,
+      "fullmove": 1,
+      "side": "black",
+      "san": "e5",
+      "uci": "e7e5",
+      "fen_before": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "fen_after": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "eval_before": {
+        "cp_mover": -26,
+        "score_obj": {
+          "type": "cp",
+          "value": -26
+        }
+      },
+      "eval_after": {
+        "cp_mover": -23,
+        "score_obj": {
+          "type": "cp",
+          "value": 23
+        }
+      },
+      "eval_white_cp": 23,
+      "best_move": {
+        "san": "c5",
+        "uci": "c7c5",
+        "cp_mover": -26
+      },
+      "second_best": {
+        "san": "e5",
+        "uci": "e7e5",
+        "cp_mover": -34
+      },
+      "best_line_after": [
+        "g1f3",
+        "b8c6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "g8f6",
+        "d4c6",
+        "b7c6"
+      ],
+      "cpl": 0,
+      "winperc_before": 47.61,
+      "winperc_after": 47.88,
+      "winperc_loss": 0.0,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 3,
+      "fullmove": 2,
+      "side": "white",
+      "san": "Nf3",
+      "uci": "g1f3",
+      "fen_before": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "fen_after": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+      "eval_before": {
+        "cp_mover": 23,
+        "score_obj": {
+          "type": "cp",
+          "value": 23
+        }
+      },
+      "eval_after": {
+        "cp_mover": 21,
+        "score_obj": {
+          "type": "cp",
+          "value": -21
+        }
+      },
+      "eval_white_cp": 21,
+      "best_move": {
+        "san": "Nf3",
+        "uci": "g1f3",
+        "cp_mover": 23
+      },
+      "second_best": {
+        "san": "Nc3",
+        "uci": "b1c3",
+        "cp_mover": 12
+      },
+      "best_line_after": [
+        "b8c6",
+        "f1b5",
+        "a7a6",
+        "b5a4",
+        "g8f6",
+        "d2d3",
+        "b7b5",
+        "a4b3"
+      ],
+      "cpl": 2,
+      "winperc_before": 52.12,
+      "winperc_after": 51.93,
+      "winperc_loss": 0.18,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 99.2,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 4,
+      "fullmove": 2,
+      "side": "black",
+      "san": "d6",
+      "uci": "d7d6",
+      "fen_before": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+      "fen_after": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+      "eval_before": {
+        "cp_mover": -21,
+        "score_obj": {
+          "type": "cp",
+          "value": -21
+        }
+      },
+      "eval_after": {
+        "cp_mover": -55,
+        "score_obj": {
+          "type": "cp",
+          "value": 55
+        }
+      },
+      "eval_white_cp": 55,
+      "best_move": {
+        "san": "Nc6",
+        "uci": "b8c6",
+        "cp_mover": -21
+      },
+      "second_best": {
+        "san": "Nf6",
+        "uci": "g8f6",
+        "cp_mover": -52
+      },
+      "best_line_after": [
+        "d2d4",
+        "g8f6",
+        "d4e5",
+        "f6e4",
+        "c1e3",
+        "c8e6",
+        "c2c3",
+        "c7c6"
+      ],
+      "cpl": 34,
+      "winperc_before": 48.07,
+      "winperc_after": 44.95,
+      "winperc_loss": 3.11,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 86.9,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 5,
+      "fullmove": 3,
+      "side": "white",
+      "san": "d4",
+      "uci": "d2d4",
+      "fen_before": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+      "fen_after": "rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+      "eval_before": {
+        "cp_mover": 55,
+        "score_obj": {
+          "type": "cp",
+          "value": 55
+        }
+      },
+      "eval_after": {
+        "cp_mover": 60,
+        "score_obj": {
+          "type": "cp",
+          "value": -60
+        }
+      },
+      "eval_white_cp": 60,
+      "best_move": {
+        "san": "d4",
+        "uci": "d2d4",
+        "cp_mover": 55
+      },
+      "second_best": {
+        "san": "Bc4",
+        "uci": "f1c4",
+        "cp_mover": 25
+      },
+      "best_line_after": [
+        "g8f6",
+        "b1c3",
+        "b8d7",
+        "f1c4",
+        "h7h6",
+        "c1e3",
+        "c7c6",
+        "d1e2"
+      ],
+      "cpl": 0,
+      "winperc_before": 55.05,
+      "winperc_after": 55.5,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 6,
+      "fullmove": 3,
+      "side": "black",
+      "san": "Bg4",
+      "uci": "c8g4",
+      "fen_before": "rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3",
+      "fen_after": "rn1qkbnr/ppp2ppp/3p4/4p3/3PP1b1/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 4",
+      "eval_before": {
+        "cp_mover": -60,
+        "score_obj": {
+          "type": "cp",
+          "value": -60
+        }
+      },
+      "eval_after": {
+        "cp_mover": -101,
+        "score_obj": {
+          "type": "cp",
+          "value": 101
+        }
+      },
+      "eval_white_cp": 101,
+      "best_move": {
+        "san": "Nf6",
+        "uci": "g8f6",
+        "cp_mover": -60
+      },
+      "second_best": {
+        "san": "exd4",
+        "uci": "e5d4",
+        "cp_mover": -68
+      },
+      "best_line_after": [
+        "c1e3",
+        "a7a6",
+        "h2h3",
+        "g4f3",
+        "d1f3",
+        "e5d4",
+        "e3d4",
+        "b8c6"
+      ],
+      "cpl": 41,
+      "winperc_before": 44.5,
+      "winperc_after": 40.81,
+      "winperc_loss": 3.69,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 84.7,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 7,
+      "fullmove": 4,
+      "side": "white",
+      "san": "dxe5",
+      "uci": "d4e5",
+      "fen_before": "rn1qkbnr/ppp2ppp/3p4/4p3/3PP1b1/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 4",
+      "fen_after": "rn1qkbnr/ppp2ppp/3p4/4P3/4P1b1/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+      "eval_before": {
+        "cp_mover": 101,
+        "score_obj": {
+          "type": "cp",
+          "value": 101
+        }
+      },
+      "eval_after": {
+        "cp_mover": 68,
+        "score_obj": {
+          "type": "cp",
+          "value": -68
+        }
+      },
+      "eval_white_cp": 68,
+      "best_move": {
+        "san": "Be3",
+        "uci": "c1e3",
+        "cp_mover": 101
+      },
+      "second_best": {
+        "san": "Nc3",
+        "uci": "b1c3",
+        "cp_mover": 101
+      },
+      "best_line_after": [
+        "b8d7",
+        "e5d6",
+        "f8d6",
+        "b1c3",
+        "g8f6",
+        "f1e2",
+        "d8e7",
+        "h2h3"
+      ],
+      "cpl": 33,
+      "winperc_before": 59.19,
+      "winperc_after": 56.23,
+      "winperc_loss": 2.96,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 87.5,
+      "classification": "book",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 8,
+      "fullmove": 4,
+      "side": "black",
+      "san": "Bxf3",
+      "uci": "g4f3",
+      "fen_before": "rn1qkbnr/ppp2ppp/3p4/4P3/4P1b1/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+      "fen_after": "rn1qkbnr/ppp2ppp/3p4/4P3/4P3/5b2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
+      "eval_before": {
+        "cp_mover": -68,
+        "score_obj": {
+          "type": "cp",
+          "value": -68
+        }
+      },
+      "eval_after": {
+        "cp_mover": -140,
+        "score_obj": {
+          "type": "cp",
+          "value": 140
+        }
+      },
+      "eval_white_cp": 140,
+      "best_move": {
+        "san": "Nd7",
+        "uci": "b8d7",
+        "cp_mover": -68
+      },
+      "second_best": {
+        "san": "Nc6",
+        "uci": "b8c6",
+        "cp_mover": -89
+      },
+      "best_line_after": [
+        "d1f3",
+        "d6e5",
+        "f3b3",
+        "b8d7",
+        "c1e3",
+        "f8c5",
+        "e3c5",
+        "d7c5"
+      ],
+      "cpl": 72,
+      "winperc_before": 43.77,
+      "winperc_after": 37.39,
+      "winperc_loss": 6.38,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 75.0,
+      "classification": "inaccuracy",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 9,
+      "fullmove": 5,
+      "side": "white",
+      "san": "Qxf3",
+      "uci": "d1f3",
+      "fen_before": "rn1qkbnr/ppp2ppp/3p4/4P3/4P3/5b2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
+      "fen_after": "rn1qkbnr/ppp2ppp/3p4/4P3/4P3/5Q2/PPP2PPP/RNB1KB1R b KQkq - 0 5",
+      "eval_before": {
+        "cp_mover": 140,
+        "score_obj": {
+          "type": "cp",
+          "value": 140
+        }
+      },
+      "eval_after": {
+        "cp_mover": 123,
+        "score_obj": {
+          "type": "cp",
+          "value": -123
+        }
+      },
+      "eval_white_cp": 123,
+      "best_move": {
+        "san": "Qxf3",
+        "uci": "d1f3",
+        "cp_mover": 140
+      },
+      "second_best": {
+        "san": "gxf3",
+        "uci": "g2f3",
+        "cp_mover": 93
+      },
+      "best_line_after": [
+        "d6e5",
+        "f3b3",
+        "b8d7",
+        "c1e3",
+        "f8c5",
+        "e3c5",
+        "d7c5",
+        "b3b5"
+      ],
+      "cpl": 17,
+      "winperc_before": 62.61,
+      "winperc_after": 61.13,
+      "winperc_loss": 1.48,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 93.6,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 10,
+      "fullmove": 5,
+      "side": "black",
+      "san": "dxe5",
+      "uci": "d6e5",
+      "fen_before": "rn1qkbnr/ppp2ppp/3p4/4P3/4P3/5Q2/PPP2PPP/RNB1KB1R b KQkq - 0 5",
+      "fen_after": "rn1qkbnr/ppp2ppp/8/4p3/4P3/5Q2/PPP2PPP/RNB1KB1R w KQkq - 0 6",
+      "eval_before": {
+        "cp_mover": -123,
+        "score_obj": {
+          "type": "cp",
+          "value": -123
+        }
+      },
+      "eval_after": {
+        "cp_mover": -144,
+        "score_obj": {
+          "type": "cp",
+          "value": 144
+        }
+      },
+      "eval_white_cp": 144,
+      "best_move": {
+        "san": "dxe5",
+        "uci": "d6e5",
+        "cp_mover": -123
+      },
+      "second_best": {
+        "san": "Nd7",
+        "uci": "b8d7",
+        "cp_mover": -157
+      },
+      "best_line_after": [
+        "f1c4",
+        "d8f6",
+        "f3b3",
+        "b8d7",
+        "b3b7",
+        "a8b8",
+        "b7a6",
+        "f6a6"
+      ],
+      "cpl": 21,
+      "winperc_before": 38.87,
+      "winperc_after": 37.05,
+      "winperc_loss": 1.82,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 92.1,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 11,
+      "fullmove": 6,
+      "side": "white",
+      "san": "Bc4",
+      "uci": "f1c4",
+      "fen_before": "rn1qkbnr/ppp2ppp/8/4p3/4P3/5Q2/PPP2PPP/RNB1KB1R w KQkq - 0 6",
+      "fen_after": "rn1qkbnr/ppp2ppp/8/4p3/2B1P3/5Q2/PPP2PPP/RNB1K2R b KQkq - 1 6",
+      "eval_before": {
+        "cp_mover": 144,
+        "score_obj": {
+          "type": "cp",
+          "value": 144
+        }
+      },
+      "eval_after": {
+        "cp_mover": 115,
+        "score_obj": {
+          "type": "cp",
+          "value": -115
+        }
+      },
+      "eval_white_cp": 115,
+      "best_move": {
+        "san": "Bc4",
+        "uci": "f1c4",
+        "cp_mover": 144
+      },
+      "second_best": {
+        "san": "Qb3",
+        "uci": "f3b3",
+        "cp_mover": 121
+      },
+      "best_line_after": [
+        "d8f6",
+        "f3h3",
+        "b8d7",
+        "b1c3",
+        "f8c5",
+        "e1g1",
+        "f6g6",
+        "c1e3"
+      ],
+      "cpl": 29,
+      "winperc_before": 62.95,
+      "winperc_after": 60.43,
+      "winperc_loss": 2.52,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 89.3,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 12,
+      "fullmove": 6,
+      "side": "black",
+      "san": "Nf6",
+      "uci": "g8f6",
+      "fen_before": "rn1qkbnr/ppp2ppp/8/4p3/2B1P3/5Q2/PPP2PPP/RNB1K2R b KQkq - 1 6",
+      "fen_after": "rn1qkb1r/ppp2ppp/5n2/4p3/2B1P3/5Q2/PPP2PPP/RNB1K2R w KQkq - 2 7",
+      "eval_before": {
+        "cp_mover": -115,
+        "score_obj": {
+          "type": "cp",
+          "value": -115
+        }
+      },
+      "eval_after": {
+        "cp_mover": -222,
+        "score_obj": {
+          "type": "cp",
+          "value": 222
+        }
+      },
+      "eval_white_cp": 222,
+      "best_move": {
+        "san": "Qf6",
+        "uci": "d8f6",
+        "cp_mover": -115
+      },
+      "second_best": {
+        "san": "Qd7",
+        "uci": "d8d7",
+        "cp_mover": -143
+      },
+      "best_line_after": [
+        "f3b3",
+        "f8c5",
+        "c4f7",
+        "e8e7",
+        "f7d5",
+        "b8d7",
+        "b3b7",
+        "a8b8"
+      ],
+      "cpl": 107,
+      "winperc_before": 39.57,
+      "winperc_after": 30.63,
+      "winperc_loss": 8.94,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 66.7,
+      "classification": "inaccuracy",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 13,
+      "fullmove": 7,
+      "side": "white",
+      "san": "Qb3",
+      "uci": "f3b3",
+      "fen_before": "rn1qkb1r/ppp2ppp/5n2/4p3/2B1P3/5Q2/PPP2PPP/RNB1K2R w KQkq - 2 7",
+      "fen_after": "rn1qkb1r/ppp2ppp/5n2/4p3/2B1P3/1Q6/PPP2PPP/RNB1K2R b KQkq - 3 7",
+      "eval_before": {
+        "cp_mover": 222,
+        "score_obj": {
+          "type": "cp",
+          "value": 222
+        }
+      },
+      "eval_after": {
+        "cp_mover": 227,
+        "score_obj": {
+          "type": "cp",
+          "value": -227
+        }
+      },
+      "eval_white_cp": 227,
+      "best_move": {
+        "san": "Qb3",
+        "uci": "f3b3",
+        "cp_mover": 222
+      },
+      "second_best": {
+        "san": "Bg5",
+        "uci": "c1g5",
+        "cp_mover": 94
+      },
+      "best_line_after": [
+        "f8c5",
+        "c4f7",
+        "e8e7",
+        "f7d5",
+        "b8d7",
+        "b3b7",
+        "a8b8",
+        "b7a6"
+      ],
+      "cpl": 0,
+      "winperc_before": 69.37,
+      "winperc_after": 69.76,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 14,
+      "fullmove": 7,
+      "side": "black",
+      "san": "Qe7",
+      "uci": "d8e7",
+      "fen_before": "rn1qkb1r/ppp2ppp/5n2/4p3/2B1P3/1Q6/PPP2PPP/RNB1K2R b KQkq - 3 7",
+      "fen_after": "rn2kb1r/ppp1qppp/5n2/4p3/2B1P3/1Q6/PPP2PPP/RNB1K2R w KQkq - 4 8",
+      "eval_before": {
+        "cp_mover": -227,
+        "score_obj": {
+          "type": "cp",
+          "value": -227
+        }
+      },
+      "eval_after": {
+        "cp_mover": -245,
+        "score_obj": {
+          "type": "cp",
+          "value": 245
+        }
+      },
+      "eval_white_cp": 245,
+      "best_move": {
+        "san": "Bc5",
+        "uci": "f8c5",
+        "cp_mover": -227
+      },
+      "second_best": {
+        "san": "Bd6",
+        "uci": "f8d6",
+        "cp_mover": -236
+      },
+      "best_line_after": [
+        "b3b7",
+        "e7b4",
+        "b7b4",
+        "f8b4",
+        "c1d2",
+        "b4d2",
+        "b1d2",
+        "e8e7"
+      ],
+      "cpl": 18,
+      "winperc_before": 30.24,
+      "winperc_after": 28.86,
+      "winperc_loss": 1.38,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 94.0,
+      "classification": "good",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 15,
+      "fullmove": 8,
+      "side": "white",
+      "san": "Nc3",
+      "uci": "b1c3",
+      "fen_before": "rn2kb1r/ppp1qppp/5n2/4p3/2B1P3/1Q6/PPP2PPP/RNB1K2R w KQkq - 4 8",
+      "fen_after": "rn2kb1r/ppp1qppp/5n2/4p3/2B1P3/1QN5/PPP2PPP/R1B1K2R b KQkq - 5 8",
+      "eval_before": {
+        "cp_mover": 245,
+        "score_obj": {
+          "type": "cp",
+          "value": 245
+        }
+      },
+      "eval_after": {
+        "cp_mover": 230,
+        "score_obj": {
+          "type": "cp",
+          "value": -230
+        }
+      },
+      "eval_white_cp": 230,
+      "best_move": {
+        "san": "Qxb7",
+        "uci": "b3b7",
+        "cp_mover": 245
+      },
+      "second_best": {
+        "san": "Nc3",
+        "uci": "b1c3",
+        "cp_mover": 214
+      },
+      "best_line_after": [
+        "c7c6",
+        "c1g5",
+        "e8d8",
+        "c4f7",
+        "d8c7",
+        "f7e6",
+        "b8d7",
+        "e6d7"
+      ],
+      "cpl": 15,
+      "winperc_before": 71.14,
+      "winperc_after": 69.99,
+      "winperc_loss": 1.15,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 95.0,
+      "classification": "good",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 16,
+      "fullmove": 8,
+      "side": "black",
+      "san": "c6",
+      "uci": "c7c6",
+      "fen_before": "rn2kb1r/ppp1qppp/5n2/4p3/2B1P3/1QN5/PPP2PPP/R1B1K2R b KQkq - 5 8",
+      "fen_after": "rn2kb1r/pp2qppp/2p2n2/4p3/2B1P3/1QN5/PPP2PPP/R1B1K2R w KQkq - 0 9",
+      "eval_before": {
+        "cp_mover": -230,
+        "score_obj": {
+          "type": "cp",
+          "value": -230
+        }
+      },
+      "eval_after": {
+        "cp_mover": -196,
+        "score_obj": {
+          "type": "cp",
+          "value": 196
+        }
+      },
+      "eval_white_cp": 196,
+      "best_move": {
+        "san": "c6",
+        "uci": "c7c6",
+        "cp_mover": -230
+      },
+      "second_best": {
+        "san": "Qb4",
+        "uci": "e7b4",
+        "cp_mover": -264
+      },
+      "best_line_after": [
+        "c1g5",
+        "e8d8",
+        "a2a3",
+        "d8c7",
+        "e1g1",
+        "b8d7",
+        "c4f7",
+        "h7h6"
+      ],
+      "cpl": 0,
+      "winperc_before": 30.01,
+      "winperc_after": 32.7,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 17,
+      "fullmove": 9,
+      "side": "white",
+      "san": "Bg5",
+      "uci": "c1g5",
+      "fen_before": "rn2kb1r/pp2qppp/2p2n2/4p3/2B1P3/1QN5/PPP2PPP/R1B1K2R w KQkq - 0 9",
+      "fen_after": "rn2kb1r/pp2qppp/2p2n2/4p1B1/2B1P3/1QN5/PPP2PPP/R3K2R b KQkq - 1 9",
+      "eval_before": {
+        "cp_mover": 196,
+        "score_obj": {
+          "type": "cp",
+          "value": 196
+        }
+      },
+      "eval_after": {
+        "cp_mover": 196,
+        "score_obj": {
+          "type": "cp",
+          "value": -196
+        }
+      },
+      "eval_white_cp": 196,
+      "best_move": {
+        "san": "Bg5",
+        "uci": "c1g5",
+        "cp_mover": 196
+      },
+      "second_best": {
+        "san": "Be3",
+        "uci": "c1e3",
+        "cp_mover": 189
+      },
+      "best_line_after": [
+        "e8d8",
+        "a2a3",
+        "d8c7",
+        "c4f7",
+        "b8d7",
+        "e1g1",
+        "h7h6",
+        "g5e3"
+      ],
+      "cpl": 0,
+      "winperc_before": 67.3,
+      "winperc_after": 67.3,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 18,
+      "fullmove": 9,
+      "side": "black",
+      "san": "b5",
+      "uci": "b7b5",
+      "fen_before": "rn2kb1r/pp2qppp/2p2n2/4p1B1/2B1P3/1QN5/PPP2PPP/R3K2R b KQkq - 1 9",
+      "fen_after": "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10",
+      "eval_before": {
+        "cp_mover": -196,
+        "score_obj": {
+          "type": "cp",
+          "value": -196
+        }
+      },
+      "eval_after": {
+        "cp_mover": -299,
+        "score_obj": {
+          "type": "cp",
+          "value": 299
+        }
+      },
+      "eval_white_cp": 299,
+      "best_move": {
+        "san": "Kd8",
+        "uci": "e8d8",
+        "cp_mover": -196
+      },
+      "second_best": {
+        "san": "Na6",
+        "uci": "b8a6",
+        "cp_mover": -230
+      },
+      "best_line_after": [
+        "c3b5",
+        "e7b4",
+        "b5c3",
+        "b4b3",
+        "a2b3",
+        "f8b4",
+        "g5f6",
+        "g7f6"
+      ],
+      "cpl": 103,
+      "winperc_before": 32.7,
+      "winperc_after": 24.96,
+      "winperc_loss": 7.75,
+      "is_best": false,
+      "phase": "opening",
+      "accuracy": 70.5,
+      "classification": "inaccuracy",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 19,
+      "fullmove": 10,
+      "side": "white",
+      "san": "Nxb5",
+      "uci": "c3b5",
+      "fen_before": "rn2kb1r/p3qppp/2p2n2/1p2p1B1/2B1P3/1QN5/PPP2PPP/R3K2R w KQkq - 0 10",
+      "fen_after": "rn2kb1r/p3qppp/2p2n2/1N2p1B1/2B1P3/1Q6/PPP2PPP/R3K2R b KQkq - 0 10",
+      "eval_before": {
+        "cp_mover": 299,
+        "score_obj": {
+          "type": "cp",
+          "value": 299
+        }
+      },
+      "eval_after": {
+        "cp_mover": 319,
+        "score_obj": {
+          "type": "cp",
+          "value": -319
+        }
+      },
+      "eval_white_cp": 319,
+      "best_move": {
+        "san": "Nxb5",
+        "uci": "c3b5",
+        "cp_mover": 299
+      },
+      "second_best": {
+        "san": "Bxf6",
+        "uci": "g5f6",
+        "cp_mover": 158
+      },
+      "best_line_after": [
+        "e7b4",
+        "b3b4",
+        "f8b4",
+        "c2c3",
+        "c6b5",
+        "c4b5",
+        "b8d7",
+        "g5f6"
+      ],
+      "cpl": 0,
+      "winperc_before": 75.04,
+      "winperc_after": 76.4,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "opening",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 20,
+      "fullmove": 10,
+      "side": "black",
+      "san": "cxb5",
+      "uci": "c6b5",
+      "fen_before": "rn2kb1r/p3qppp/2p2n2/1N2p1B1/2B1P3/1Q6/PPP2PPP/R3K2R b KQkq - 0 10",
+      "fen_after": "rn2kb1r/p3qppp/5n2/1p2p1B1/2B1P3/1Q6/PPP2PPP/R3K2R w KQkq - 0 11",
+      "eval_before": {
+        "cp_mover": -319,
+        "score_obj": {
+          "type": "cp",
+          "value": -319
+        }
+      },
+      "eval_after": {
+        "cp_mover": -425,
+        "score_obj": {
+          "type": "cp",
+          "value": 425
+        }
+      },
+      "eval_white_cp": 425,
+      "best_move": {
+        "san": "Qb4+",
+        "uci": "e7b4",
+        "cp_mover": -319
+      },
+      "second_best": {
+        "san": "Na6",
+        "uci": "b8a6",
+        "cp_mover": -365
+      },
+      "best_line_after": [
+        "c4b5",
+        "b8d7",
+        "e1c1",
+        "e7c5",
+        "g5f6",
+        "g7f6",
+        "b5d7",
+        "e8e7"
+      ],
+      "cpl": 106,
+      "winperc_before": 23.6,
+      "winperc_after": 17.29,
+      "winperc_loss": 6.31,
+      "is_best": false,
+      "phase": "middlegame",
+      "accuracy": 75.2,
+      "classification": "inaccuracy",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 21,
+      "fullmove": 11,
+      "side": "white",
+      "san": "Bxb5+",
+      "uci": "c4b5",
+      "fen_before": "rn2kb1r/p3qppp/5n2/1p2p1B1/2B1P3/1Q6/PPP2PPP/R3K2R w KQkq - 0 11",
+      "fen_after": "rn2kb1r/p3qppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/R3K2R b KQkq - 0 11",
+      "eval_before": {
+        "cp_mover": 425,
+        "score_obj": {
+          "type": "cp",
+          "value": 425
+        }
+      },
+      "eval_after": {
+        "cp_mover": 513,
+        "score_obj": {
+          "type": "cp",
+          "value": -513
+        }
+      },
+      "eval_white_cp": 513,
+      "best_move": {
+        "san": "Bxb5+",
+        "uci": "c4b5",
+        "cp_mover": 425
+      },
+      "second_best": {
+        "san": "Qxb5+",
+        "uci": "b3b5",
+        "cp_mover": 60
+      },
+      "best_line_after": [
+        "e8d8",
+        "e1c1",
+        "d8c8",
+        "d1d3",
+        "e7c7",
+        "g5f6",
+        "g7f6",
+        "d3c3"
+      ],
+      "cpl": 0,
+      "winperc_before": 82.71,
+      "winperc_after": 86.86,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 100.0,
+      "classification": "great",
+      "flags": {
+        "sacrifice": false,
+        "only_move": true,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 22,
+      "fullmove": 11,
+      "side": "black",
+      "san": "Nbd7",
+      "uci": "b8d7",
+      "fen_before": "rn2kb1r/p3qppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/R3K2R b KQkq - 0 11",
+      "fen_after": "r3kb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/R3K2R w KQkq - 1 12",
+      "eval_before": {
+        "cp_mover": -513,
+        "score_obj": {
+          "type": "cp",
+          "value": -513
+        }
+      },
+      "eval_after": {
+        "cp_mover": -510,
+        "score_obj": {
+          "type": "cp",
+          "value": 510
+        }
+      },
+      "eval_white_cp": 510,
+      "best_move": {
+        "san": "Kd8",
+        "uci": "e8d8",
+        "cp_mover": -513
+      },
+      "second_best": {
+        "san": "Nbd7",
+        "uci": "b8d7",
+        "cp_mover": -518
+      },
+      "best_line_after": [
+        "e1c1",
+        "a8b8",
+        "d1d7",
+        "e7d7",
+        "b5d7",
+        "f6d7",
+        "b3d5",
+        "f8e7"
+      ],
+      "cpl": 0,
+      "winperc_before": 13.14,
+      "winperc_after": 13.26,
+      "winperc_loss": 0.0,
+      "is_best": false,
+      "phase": "middlegame",
+      "accuracy": 100.0,
+      "classification": "excellent",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 23,
+      "fullmove": 12,
+      "side": "white",
+      "san": "O-O-O",
+      "uci": "e1c1",
+      "fen_before": "r3kb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/R3K2R w KQkq - 1 12",
+      "fen_after": "r3kb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R b kq - 2 12",
+      "eval_before": {
+        "cp_mover": 510,
+        "score_obj": {
+          "type": "cp",
+          "value": 510
+        }
+      },
+      "eval_after": {
+        "cp_mover": 493,
+        "score_obj": {
+          "type": "cp",
+          "value": -493
+        }
+      },
+      "eval_white_cp": 493,
+      "best_move": {
+        "san": "O-O-O",
+        "uci": "e1c1",
+        "cp_mover": 510
+      },
+      "second_best": {
+        "san": "Bxf6",
+        "uci": "g5f6",
+        "cp_mover": 344
+      },
+      "best_line_after": [
+        "a8b8",
+        "d1d7",
+        "e7d7",
+        "b5d7",
+        "f6d7",
+        "b3d5",
+        "f8c5",
+        "h1d1"
+      ],
+      "cpl": 17,
+      "winperc_before": 86.74,
+      "winperc_after": 86.0,
+      "winperc_loss": 0.74,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 96.7,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 24,
+      "fullmove": 12,
+      "side": "black",
+      "san": "Rd8",
+      "uci": "a8d8",
+      "fen_before": "r3kb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R b kq - 2 12",
+      "fen_after": "3rkb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R w k - 3 13",
+      "eval_before": {
+        "cp_mover": -493,
+        "score_obj": {
+          "type": "cp",
+          "value": -493
+        }
+      },
+      "eval_after": {
+        "cp_mover": -563,
+        "score_obj": {
+          "type": "cp",
+          "value": 563
+        }
+      },
+      "eval_white_cp": 563,
+      "best_move": {
+        "san": "Rb8",
+        "uci": "a8b8",
+        "cp_mover": -493
+      },
+      "second_best": {
+        "san": "Rd8",
+        "uci": "a8d8",
+        "cp_mover": -557
+      },
+      "best_line_after": [
+        "d1d7",
+        "d8d7",
+        "h1d1",
+        "e7c5",
+        "g5f6",
+        "f8d6",
+        "b5d7",
+        "e8d7"
+      ],
+      "cpl": 70,
+      "winperc_before": 14.0,
+      "winperc_after": 11.17,
+      "winperc_loss": 2.83,
+      "is_best": false,
+      "phase": "middlegame",
+      "accuracy": 88.0,
+      "classification": "good",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 25,
+      "fullmove": 13,
+      "side": "white",
+      "san": "Rxd7",
+      "uci": "d1d7",
+      "fen_before": "3rkb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R w k - 3 13",
+      "fen_after": "3rkb1r/p2Rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2K4R b k - 0 13",
+      "eval_before": {
+        "cp_mover": 563,
+        "score_obj": {
+          "type": "cp",
+          "value": 563
+        }
+      },
+      "eval_after": {
+        "cp_mover": 535,
+        "score_obj": {
+          "type": "cp",
+          "value": -535
+        }
+      },
+      "eval_white_cp": 535,
+      "best_move": {
+        "san": "Rxd7",
+        "uci": "d1d7",
+        "cp_mover": 563
+      },
+      "second_best": {
+        "san": "Rd5",
+        "uci": "d1d5",
+        "cp_mover": 469
+      },
+      "best_line_after": [
+        "d8d7",
+        "h1d1",
+        "e7c5",
+        "g5f6",
+        "f8d6",
+        "b5d7",
+        "e8d7",
+        "f6g7"
+      ],
+      "cpl": 28,
+      "winperc_before": 88.83,
+      "winperc_after": 87.76,
+      "winperc_loss": 1.07,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 95.3,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 26,
+      "fullmove": 13,
+      "side": "black",
+      "san": "Rxd7",
+      "uci": "d8d7",
+      "fen_before": "3rkb1r/p2Rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2K4R b k - 0 13",
+      "fen_after": "4kb1r/p2rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2K4R w k - 0 14",
+      "eval_before": {
+        "cp_mover": -535,
+        "score_obj": {
+          "type": "cp",
+          "value": -535
+        }
+      },
+      "eval_after": {
+        "cp_mover": -575,
+        "score_obj": {
+          "type": "cp",
+          "value": 575
+        }
+      },
+      "eval_white_cp": 575,
+      "best_move": {
+        "san": "Rxd7",
+        "uci": "d8d7",
+        "cp_mover": -535
+      },
+      "second_best": {
+        "san": "Nxd7",
+        "uci": "f6d7",
+        "cp_mover": -589
+      },
+      "best_line_after": [
+        "h1d1",
+        "e7c5",
+        "g5f6",
+        "f8d6",
+        "b5d7",
+        "e8d7",
+        "f6g7",
+        "h8d8"
+      ],
+      "cpl": 40,
+      "winperc_before": 12.24,
+      "winperc_after": 10.74,
+      "winperc_loss": 1.5,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 93.5,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 27,
+      "fullmove": 14,
+      "side": "white",
+      "san": "Rd1",
+      "uci": "h1d1",
+      "fen_before": "4kb1r/p2rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2K4R w k - 0 14",
+      "fen_after": "4kb1r/p2rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR4 b k - 1 14",
+      "eval_before": {
+        "cp_mover": 575,
+        "score_obj": {
+          "type": "cp",
+          "value": 575
+        }
+      },
+      "eval_after": {
+        "cp_mover": 580,
+        "score_obj": {
+          "type": "cp",
+          "value": -580
+        }
+      },
+      "eval_white_cp": 580,
+      "best_move": {
+        "san": "Rd1",
+        "uci": "h1d1",
+        "cp_mover": 575
+      },
+      "second_best": {
+        "san": "Bxf6",
+        "uci": "g5f6",
+        "cp_mover": 218
+      },
+      "best_line_after": [
+        "e7c5",
+        "g5f6",
+        "f8d6",
+        "b5d7",
+        "e8d7",
+        "f6g7",
+        "h8c8",
+        "b3f7"
+      ],
+      "cpl": 0,
+      "winperc_before": 89.26,
+      "winperc_after": 89.43,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 28,
+      "fullmove": 14,
+      "side": "black",
+      "san": "Qe6",
+      "uci": "e7e6",
+      "fen_before": "4kb1r/p2rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR4 b k - 1 14",
+      "fen_after": "4kb1r/p2r1ppp/4qn2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 2 15",
+      "eval_before": {
+        "cp_mover": -580,
+        "score_obj": {
+          "type": "cp",
+          "value": -580
+        }
+      },
+      "eval_after": {
+        "cp_mover": -737,
+        "score_obj": {
+          "type": "cp",
+          "value": 737
+        }
+      },
+      "eval_white_cp": 737,
+      "best_move": {
+        "san": "Qc5",
+        "uci": "e7c5",
+        "cp_mover": -580
+      },
+      "second_best": {
+        "san": "Qd6",
+        "uci": "e7d6",
+        "cp_mover": -612
+      },
+      "best_line_after": [
+        "b5d7",
+        "e6d7",
+        "b3b8",
+        "e8e7",
+        "b8e5",
+        "e7d8",
+        "e5b8",
+        "d8e7"
+      ],
+      "cpl": 157,
+      "winperc_before": 10.57,
+      "winperc_after": 6.22,
+      "winperc_loss": 4.35,
+      "is_best": false,
+      "phase": "middlegame",
+      "accuracy": 82.2,
+      "classification": "good",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 29,
+      "fullmove": 15,
+      "side": "white",
+      "san": "Bxd7+",
+      "uci": "b5d7",
+      "fen_before": "4kb1r/p2r1ppp/4qn2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 2 15",
+      "fen_after": "4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4 b k - 0 15",
+      "eval_before": {
+        "cp_mover": 737,
+        "score_obj": {
+          "type": "cp",
+          "value": 737
+        }
+      },
+      "eval_after": {
+        "cp_mover": 732,
+        "score_obj": {
+          "type": "cp",
+          "value": -732
+        }
+      },
+      "eval_white_cp": 732,
+      "best_move": {
+        "san": "Bxd7+",
+        "uci": "b5d7",
+        "cp_mover": 737
+      },
+      "second_best": {
+        "san": "Bxf6",
+        "uci": "g5f6",
+        "cp_mover": 632
+      },
+      "best_line_after": [
+        "e6d7",
+        "b3b8",
+        "e8e7",
+        "b8e5",
+        "e7d8",
+        "e5b8",
+        "d8e7",
+        "d1d7"
+      ],
+      "cpl": 5,
+      "winperc_before": 93.78,
+      "winperc_after": 93.67,
+      "winperc_loss": 0.11,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 99.5,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 30,
+      "fullmove": 15,
+      "side": "black",
+      "san": "Nxd7",
+      "uci": "f6d7",
+      "fen_before": "4kb1r/p2B1ppp/4qn2/4p1B1/4P3/1Q6/PPP2PPP/2KR4 b k - 0 15",
+      "fen_after": "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
+      "eval_before": {
+        "cp_mover": -732,
+        "score_obj": {
+          "type": "cp",
+          "value": -732
+        }
+      },
+      "eval_after": {
+        "cp_mover": -9998,
+        "score_obj": {
+          "type": "mate",
+          "value": 2
+        }
+      },
+      "eval_white_cp": 9998,
+      "best_move": {
+        "san": "Qxd7",
+        "uci": "e6d7",
+        "cp_mover": -732
+      },
+      "second_best": {
+        "san": "Ke7",
+        "uci": "e8e7",
+        "cp_mover": -9996
+      },
+      "best_line_after": [
+        "b3b8",
+        "d7b8",
+        "d1d8"
+      ],
+      "cpl": 268,
+      "winperc_before": 6.33,
+      "winperc_after": 0.0,
+      "winperc_loss": 6.33,
+      "is_best": false,
+      "phase": "middlegame",
+      "accuracy": 75.1,
+      "classification": "inaccuracy",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 31,
+      "fullmove": 16,
+      "side": "white",
+      "san": "Qb8+",
+      "uci": "b3b8",
+      "fen_before": "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 16",
+      "fen_after": "1Q2kb1r/p2n1ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 b k - 1 16",
+      "eval_before": {
+        "cp_mover": 9998,
+        "score_obj": {
+          "type": "mate",
+          "value": 2
+        }
+      },
+      "eval_after": {
+        "cp_mover": 9999,
+        "score_obj": {
+          "type": "mate",
+          "value": -1
+        }
+      },
+      "eval_white_cp": 9999,
+      "best_move": {
+        "san": "Qb8+",
+        "uci": "b3b8",
+        "cp_mover": 9998
+      },
+      "second_best": {
+        "san": "Qb7",
+        "uci": "b3b7",
+        "cp_mover": 305
+      },
+      "best_line_after": [
+        "d7b8",
+        "d1d8"
+      ],
+      "cpl": 0,
+      "winperc_before": 100.0,
+      "winperc_after": 100.0,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 100.0,
+      "classification": "brilliant",
+      "flags": {
+        "sacrifice": true,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 32,
+      "fullmove": 16,
+      "side": "black",
+      "san": "Nxb8",
+      "uci": "d7b8",
+      "fen_before": "1Q2kb1r/p2n1ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 b k - 1 16",
+      "fen_after": "1n2kb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 w k - 0 17",
+      "eval_before": {
+        "cp_mover": -9999,
+        "score_obj": {
+          "type": "mate",
+          "value": -1
+        }
+      },
+      "eval_after": {
+        "cp_mover": -9999,
+        "score_obj": {
+          "type": "mate",
+          "value": 1
+        }
+      },
+      "eval_white_cp": 9999,
+      "best_move": {
+        "san": "Nxb8",
+        "uci": "d7b8",
+        "cp_mover": -9999
+      },
+      "second_best": null,
+      "best_line_after": [
+        "d1d8"
+      ],
+      "cpl": 0,
+      "winperc_before": 0.0,
+      "winperc_after": 0.0,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    },
+    {
+      "ply": 33,
+      "fullmove": 17,
+      "side": "white",
+      "san": "Rd8#",
+      "uci": "d1d8",
+      "fen_before": "1n2kb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 w k - 0 17",
+      "fen_after": "1n1Rkb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2K5 b k - 1 17",
+      "eval_before": {
+        "cp_mover": 9999,
+        "score_obj": {
+          "type": "mate",
+          "value": 1
+        }
+      },
+      "eval_after": {
+        "cp_mover": 10000,
+        "score_obj": {
+          "type": "mate",
+          "value": 0
+        }
+      },
+      "eval_white_cp": 10000,
+      "best_move": {
+        "san": "Rd8#",
+        "uci": "d1d8",
+        "cp_mover": 9999
+      },
+      "second_best": {
+        "san": "a3",
+        "uci": "a2a3",
+        "cp_mover": -724
+      },
+      "best_line_after": [],
+      "cpl": 0,
+      "winperc_before": 100.0,
+      "winperc_after": 100.0,
+      "winperc_loss": 0.0,
+      "is_best": true,
+      "phase": "middlegame",
+      "accuracy": 100.0,
+      "classification": "best",
+      "flags": {
+        "sacrifice": false,
+        "only_move": false,
+        "missed_win": false
+      }
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "white": 97.4,
+      "black": 86.5
+    },
+    "counts": {
+      "white": {
+        "brilliant": 1,
+        "great": 1,
+        "best": 10,
+        "excellent": 0,
+        "good": 1,
+        "book": 4,
+        "inaccuracy": 0,
+        "mistake": 0,
+        "blunder": 0
+      },
+      "black": {
+        "brilliant": 0,
+        "great": 0,
+        "best": 4,
+        "excellent": 1,
+        "good": 3,
+        "book": 3,
+        "inaccuracy": 5,
+        "mistake": 0,
+        "blunder": 0
+      }
+    },
+    "phase_avg_winperc_loss": {
+      "white": {
+        "opening": 0.8,
+        "middlegame": 0.3,
+        "endgame": null
+      },
+      "black": {
+        "opening": 3.7,
+        "middlegame": 3.0,
+        "endgame": null
+      }
+    },
+    "critical_moments": [
+      {
+        "ply": 12,
+        "fullmove": 6,
+        "side": "black",
+        "san": "Nf6",
+        "classification": "inaccuracy",
+        "phase": "opening",
+        "winperc_before": 39.57,
+        "winperc_after": 30.63,
+        "winperc_loss": 8.94,
+        "best_move_san": "Qf6",
+        "missed_win": false
+      },
+      {
+        "ply": 18,
+        "fullmove": 9,
+        "side": "black",
+        "san": "b5",
+        "classification": "inaccuracy",
+        "phase": "opening",
+        "winperc_before": 32.7,
+        "winperc_after": 24.96,
+        "winperc_loss": 7.75,
+        "best_move_san": "Kd8",
+        "missed_win": false
+      },
+      {
+        "ply": 8,
+        "fullmove": 4,
+        "side": "black",
+        "san": "Bxf3",
+        "classification": "inaccuracy",
+        "phase": "opening",
+        "winperc_before": 43.77,
+        "winperc_after": 37.39,
+        "winperc_loss": 6.38,
+        "best_move_san": "Nd7",
+        "missed_win": false
+      }
+    ]
+  }
+}

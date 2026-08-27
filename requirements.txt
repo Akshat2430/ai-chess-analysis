@@ -1,0 +1,10 @@
+chess>=1.11
+requests>=2.31
+
+# optional — only needed for coach.py's `--coach api` path; imported lazily,
+# the tool runs fine without it (brief mode still works).
+anthropic>=0.39
+
+# optional — lets cli.py load ANTHROPIC_API_KEY / ANTHROPIC_MODEL from a
+# .env file; without it, `export` the vars yourself instead.
+python-dotenv>=1.0

@@ -1,0 +1,9 @@
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "StrongBot"]
+[Black "WeakBot"]
+[Result "1-0"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qe5+ 4. Be2 Bg4 5. d4 Bxe2 6. Ngxe2 Qh5 7. d5 c6 8. Be3 Nf6 9. Qd4 cxd5 10. Nf4 Qh4 11. Ncxd5 Nxd5 12. Qxd5 Nc6 13. O-O-O Rd8 14. Qb5 e5 15. Qxb7 Nb8 16. Rxd8+ Qxd8 17. Nh5 Rg8 18. Rd1 Nd7 19. Bxa7 Qg5+ 20. f4 Qe7 21. Bb6 f6 22. Qc8+ Kf7 23. Rxd7 Qxd7 24. Qxd7+ Kg6 25. Qe8+ Kh6 26. fxe5 Kg5 27. Be3+ Kg4 28. Ng3 g5 29. Qh5# 1-0
